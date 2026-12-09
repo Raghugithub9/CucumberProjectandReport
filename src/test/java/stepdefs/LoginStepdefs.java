@@ -35,7 +35,7 @@ public class LoginStepdefs {
 	public void i_enter_Username() {
 	    // Write code here that turns the phrase above into concrete actions
 		
-		WebElement username = driver.findElement(By.name("user_login"));
+		WebElement username = driver.findElement(By.name("email"));
 		username.sendKeys("raghutestsdet@gmail.com");
 	    
 	}
@@ -44,7 +44,7 @@ public class LoginStepdefs {
 	public void i_enter_Password() {
 	    // Write code here that turns the phrase above into concrete actions
 		
-		WebElement password = driver.findElement(By.name("user_pwd"));
+		WebElement password = driver.findElement(By.name("password"));
 		password.sendKeys("RaghuSdet!23");
 	    
 	}
@@ -69,7 +69,7 @@ public class LoginStepdefs {
 	@When("I enter Username as {string}")
 	public void i_enter_Username_as(String usernamevlu) {
 	    // Write code here that turns the phrase above into concrete actions
-		WebElement username = driver.findElement(By.name("user_login"));
+		WebElement username = driver.findElement(By.name("email"));
 		username.sendKeys(usernamevlu);
 	    
 	}
@@ -78,7 +78,7 @@ public class LoginStepdefs {
 	public void i_enter_Password_as(String passwordvlu) {
 	    // Write code here that turns the phrase above into concrete actions
 		
-		WebElement password = driver.findElement(By.name("user_pwd"));
+		WebElement password = driver.findElement(By.name("password"));
 		password.sendKeys(passwordvlu);
 	    
 	}
